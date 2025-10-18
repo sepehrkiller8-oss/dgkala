@@ -1,0 +1,91 @@
+div.por{
+    width: 1238.667px;
+    height: 410.094px;
+    border: 1px solid #e2e2e2;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-right: 17px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-right: 7px;
+}
+div.por>span.por{
+    font-size: 21px;
+    position: relative;
+    bottom: 7px;
+    right: 540px;
+    display: inline-block;
+}
+div.por>svg.por{
+    position: relative;
+    right: 344px;
+    font-size: 10px;
+    display: inline-block;
+}
+div.por>svg.bad{
+    width: 0px;
+    height: 0px;
+}
+div.por>p.por{
+    display: inline-block;
+    color: #4acbda;
+    font-size: 16px;
+    position: relative;
+    right: 930px;
+    bottom: 10px;
+}
+.bas.swiper {
+    width: 100%;
+    height: 310px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+div.bas{
+    margin-top: 30px;
+}
+.bas.swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    background: #ffffff;
+    height: calc((100% - 30px) / 2) !important;
+
+    /* Center slide text vertically */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+img.kal{
+    width: 86px;
+    height: 86px;
+  }
+  span.kal{
+    color: #19bfd3;
+    height: 86px;
+    font-size: 26px;
+    position: relative;
+    bottom: 30px;
+    right: 10px;
+  }
+  p.kala{
+    width: 173.84px;
+    height: 52.6px;
+    color: #5e5f7d;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 30px;
+    position: relative;
+    bottom: 75px;
+    right: 130px;
+  }
+  p.kalaa{
+    width: 173.84px;
+    height: 52.6px;
+    color: #5e5f7d;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 30px;
+    position: relative;
+    bottom: 61px;
+    right: 130px;
+  }
+  /* <Mahdi.Habibi.مهدی حبیبی> */

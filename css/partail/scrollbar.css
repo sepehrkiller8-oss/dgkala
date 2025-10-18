@@ -1,0 +1,31 @@
+body::-webkit-scrollbar {
+    width: 8px;
+}
+body::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+body::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 8px;
+}
+.nav3::-webkit-scrollbar {
+    width: 8px;
+}
+.nav3::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.nav3::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 8px;
+}
+.list2::-webkit-scrollbar {
+    width: 8px;
+}
+.list2::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+.list3::-webkit-scrollbar-thumb {
+    background: #bbb;
+    border-radius: 8px;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

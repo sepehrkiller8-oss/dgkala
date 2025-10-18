@@ -1,0 +1,14 @@
+body, *::placeholder{
+    font-family: iranyekan,sans-serif;
+}
+.container{
+    max-width: 1335.5px;
+    margin:0 auto ;
+}
+.container-lg{
+    max-width: 1920px ;
+}
+.container-menu{
+    max-width: 1676px;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

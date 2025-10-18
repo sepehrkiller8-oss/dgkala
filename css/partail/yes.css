@@ -1,0 +1,90 @@
+div.mahdi{
+    width: 1240px;
+    height: 100px;
+    background-color: #EBEDED;
+    border-radius: 20px;
+    padding: 12px;
+    margin-right: 13px;
+}
+div.mh{
+    display: inline-block;
+}
+div.mahdi>div.mh>a>img.mh{
+    display: inline-block;
+    position: relative;
+    bottom: 19px;
+    right: 30px;
+}
+div.mahdi>div.mh>a>img.mhh{
+    display: inline-block;
+    position: relative;
+    right: 50px;
+    bottom: 37px;
+}
+div.border{
+    width: 110px;
+    height: 30px;
+    border-radius: 20px;
+    background-color: #029A49;
+    display: inline-block;
+    position: relative;
+    right: 65px;
+    bottom: 34px;
+}
+div.mh>a.ta{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+    position: relative;
+    left: 37px;
+    bottom: 44px;
+}
+div.mh>a>img.zard{
+    width: 70px;
+    height: 70px;
+    border-radius: 100%;
+    position: relative;
+    right: 25px;
+    margin-right: 5px;
+}
+div.more{
+    width: 135px;
+    height: 50px;
+    border-radius: 30px;
+    background-color: rgb(255, 255, 255);
+    position: relative;
+    right: 1063px;
+    bottom: 82px;
+}
+div.mahdi>span{
+    font-size: 14px;
+    color: #029A49;
+    position: relative;
+    right: 1078px;
+    bottom: 124px;
+}
+svg.bashe{
+    position: relative;
+    right: 1080px;
+}
+svg.beham{
+    width: 0px;
+    height: 0px;
+}
+div.rank{
+    width: 30px;
+    height: 20px;
+    border-radius: 30px;
+    background-color: #d32f2f;
+    position: relative;
+    bottom: 25px;
+    right: 27px;
+}
+span.rank{
+    color: white;
+    font-size: 13px;
+    position: relative;
+    right: 5px;
+    bottom: 3px;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

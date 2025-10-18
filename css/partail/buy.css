@@ -1,0 +1,29 @@
+div.buy{
+    padding-right: 20px;
+}
+div.buy>h3{
+    text-align: center;
+    font-size: 25px;
+}
+span.slid{
+    width: 150px;
+    height: 140px;
+    display: inline-block;
+    margin-top: 30px;
+    padding: 16px;
+    direction: rtl;
+}
+span.slid>img.slid{
+    width: 100px;
+    height: 100px;
+    direction: rtl;
+    display: block;
+    position: relative;
+    right: 10px;
+}
+span.slid>p{
+    margin-top: 8px;
+    text-align: center;
+    font-size: 13px;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

@@ -1,0 +1,96 @@
+div.borderr{
+    width: 400px;
+    height: 480.42px;
+    border: 1px solid #e2e2e2;
+    border-radius: 13px;
+    margin-top: 50px;
+    margin-right: 450px;
+    padding: 32px;
+}
+div.borderr>img.bor{
+    width: 100px;
+    height: 69.229px;
+    margin-right: 115px;
+}
+div.borderr>h1.bor{
+    margin-top: 16px;
+    font-size: 23px;
+    font-family: iran;
+}
+div.borderr>p.bor{
+    margin-top: 27px;
+    color: #6b72a0;
+    font-family: iran;
+    font-size: 15px;
+    display: block;
+}
+div.borderr>p.borr{
+    color: #6b72a0;
+    font-family: iran;
+    font-size: 15px;
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 16px;
+}
+div.vo{
+    width: 334.67px;
+    height: 48px;
+}
+div.vo>form>input{
+    width: 334.67px;
+    height: 48px;
+    border: 1px solid #c33d54;
+    border-radius: 8px;
+    margin-top: 5px;
+}
+p.vo{
+    color: #c33d54;
+    font-family: iran;
+    font-size: 15px;
+    margin-top: 13px;
+}
+div.vod{
+    width: 334.67px;
+    height: 48px;
+    background-color: #ef4056;
+    border-radius: 8px;
+    margin-top: 30px;
+}
+p.vod{
+    font-family: iran;
+    text-align: center;
+    position: relative;
+    bottom: 34px;
+    color: white;
+}
+p.shar{
+    font-family: iran;
+    font-size: 14px;
+    color: #916f7d;
+    display: inline-block;
+}
+p.sharr{
+    font-family: iran;
+    font-size: 14px;
+    display: inline-block;
+    color: #189ec1;
+}
+p.shar2{
+    font-family: iran;
+    font-size: 14px;
+    color: #916f7d;
+    display: inline-block;
+}
+p.sharr2{
+    font-family: iran;
+    font-size: 14px;
+    display: inline-block;
+    color: #189ec1;
+}
+p.shar3{
+    font-family: iran;
+    font-size: 14px;
+    color: #916f7d;
+    display: inline-block;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

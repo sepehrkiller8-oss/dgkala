@@ -1,0 +1,57 @@
+div.three{
+    width: 1235px;
+    height: 250px;
+    margin-right: 15px;
+    margin-top: 15px;
+    border: 1px solid #e2e2e4;
+    border-radius: 15px;
+}
+ div.three>span.three{
+    font-size: 25px;
+    position: relative;
+    right: 500px;
+    top: 30px;
+}
+div.three>svg.bad{
+  width: 0px;
+  height: 0px;
+}
+div.three>svg.khob{
+  position: relative;
+  right: 500px;
+  top: 39px;
+}
+.mahdii .swiper {
+  width: 100%;
+  height: 100%;
+}
+.mahdii .swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-left: 1px solid #e2e2e4;
+}
+.mahdii .swiper-slide img {
+  display: block;
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+}
+div.mahdii{
+  background-color: white;
+  height: 110px;
+  width: 1233px;
+  margin-right: 0px;
+  position: relative;
+  top: 70px;
+}
+.mahdii .swiper-slide img.charmm {
+  display: block;
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */

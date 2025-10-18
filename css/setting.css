@@ -1,0 +1,19 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: mahdi;
+}
+div.wrapper{
+    width: 100%;
+    font-family: iran;
+}
+@font-face {
+    font-family: mahdi;
+    src: url(../font/Iranian\ Sans.ttf);
+}
+@font-face{
+    font-family: iran;
+    src: url(../fonts/ttf/iranyekanwebblackfanum.ttf);
+}
+/* <Mahdi.Habibi.مهدی حبیبی> */
